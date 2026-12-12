@@ -18,6 +18,7 @@ Designed as a long-term Living Framework, this project will be continuously refi
 
 * **Compliance & Confidentiality Statement**: All risk archetypes and structural analyses discussed in this project are synthesized from generalized industry patterns and publicly available records. No proprietary data, trade secrets, or confidential information from any specific employer, organization, or partner is disclosed.
 
+* **AI Assistance Note**: Structural drafting, multilingual proofreading, and formatting suggestions were assisted by Gemini; final content and accountability remain with the author.
 ---
 
 ## 1. Background & Core Philosophy: Extending Iterative Validation to Active Defense
